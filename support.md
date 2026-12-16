@@ -70,5 +70,5 @@ Die App ist ein Hilfsmittel und ersetzt nicht die Lagebeurteilung durch die Eins
 
 ## Datenschutz
 
-Informationen zum Datenschutz finden Sie in der [Datenschutzerklärung](datenschutz.html).
+Informationen zum Datenschutz finden Sie in der [Datenschutzerklärung](datenschutz.md).
 
